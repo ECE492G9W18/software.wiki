@@ -12,3 +12,9 @@
   - this build has excessive CPU usage (75%+ idle), runs slowly
 - will purchase another MicroSD and write new linux build for parallel development
   - new build runs much faster and has python, but requires more work for internet/video
+
+## Feb 22
+- Both builds of linux mounted on MicroSD cards, replacing the LXDE opencl image file with a standard LXDE from manufacturer website (same source as UBUNTU image file)
+- UBUNTU desktop running with much lower CPU usage (<10% when desktop idle, not sure why)
+- Software is running with correct identification on 2 frames/second (doesn't identify on every frame, but does eventually)
+  - getting 5+ fps on UBUNTU (jumps CPU usage to 65-80%)
