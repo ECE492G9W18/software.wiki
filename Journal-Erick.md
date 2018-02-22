@@ -19,7 +19,7 @@
   - LXDE image loaded on 32 GB MicroSD
 - Current plan going forward is to load all necessary components on both systems and test which will be faster/more effective
   - no added cost of using both, a few extra man hours required, but once the process is learned it should be simple to replicate on the other OS version
-- UBUNTU desktop running with much lower CPU usage (<10% when desktop idle, not sure why)
+- UBUNTU desktop running with much lower CPU usage than yesterday (<10% when desktop idle, not sure why)
 - Software is running with correct identification on 2 frames/second (doesn't identify on every frame, but does eventually)
   - getting 5+ fps on UBUNTU (jumps CPU usage to 65-80%)
   - VM testing of camera capture and software processing on UBUNTU with Dual-core system shows CPU core usage of 110%
