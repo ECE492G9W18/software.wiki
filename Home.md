@@ -12,5 +12,4 @@ Please check the "Project Task Dependencies" flowchart on the Group drive and id
   - if the flowchart needs to be changed/updated, bring it up at the meeting or log it in your journal
   
 ## Next scheduled meeting: 
-Thursday February 22 @ 3pm in lab room
-Friday February 23 @ 2pm in lab room
+Friday February 23 @ 2pm in lab room (meeting with TA)
