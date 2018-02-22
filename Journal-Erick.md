@@ -18,3 +18,6 @@
 - UBUNTU desktop running with much lower CPU usage (<10% when desktop idle, not sure why)
 - Software is running with correct identification on 2 frames/second (doesn't identify on every frame, but does eventually)
   - getting 5+ fps on UBUNTU (jumps CPU usage to 65-80%)
+  - VM testing of camera capture and software processing on UBUNTU with Dual-core system shows CPU core usage of 110%
+- LXDE runs more smoothly and slightly faster, but has no video capture application
+  - It does have internet connection functionality (I think, can't test with the school wifi due to router constraints, but the applications are there) so downloading needed programs/components should be possible
