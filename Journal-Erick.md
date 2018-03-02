@@ -25,4 +25,10 @@
   - VM testing of camera capture and software processing on UBUNTU with Dual-core system shows CPU core usage of 110%
 - LXDE runs more smoothly and slightly faster, but has no video capture application
   - It does have internet connection functionality (I think, can't test with the school wifi due to router constraints, but the applications are there) so downloading needed programs/components should be possible
-- since most of our hardware component is being replaced by linux applications, we're looking into accessing the board GPIO pins to control servo motors (hardware frame provided by robomaster student club
+- since most of our hardware component is being replaced by linux applications, we're looking into accessing the board GPIO pins to control servo motors (hardware frame provided by robomaster student club)
+
+## Mar 1
+- writing progress report
+
+## Mar 2 
+- progress report continued
