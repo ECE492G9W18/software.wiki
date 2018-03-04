@@ -32,3 +32,9 @@
 
 ## Mar 2 
 - progress report continued
+- Motor requires output from HPS GPIO, not FPGA GPIO. Must find correct pins
+- OpenCV space requirements are high (5.9Gb) to high for LXDE
+
+## Mar 4
+- progress report
+- finding voltage characteristics for interfaces
